@@ -1,0 +1,7 @@
+bin/
+obj/
+*.db
+.vs/
+.vscode/
+*.sqlite
+*.sqlite3
